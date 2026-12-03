@@ -1,0 +1,65 @@
+{
+  "banner": "Example data",
+  "episode": {
+    "label": "Sample episode",
+    "title": "周末手冲壶上新"
+  },
+  "platforms": [
+    {
+      "id": "x",
+      "label": "X",
+      "followers": 1284,
+      "days": [
+        { "date": "Nov 27", "plays": 186, "likes": 14 },
+        { "date": "Nov 28", "plays": 240, "likes": 21 },
+        { "date": "Nov 29", "plays": 164, "likes": 11 },
+        { "date": "Nov 30", "plays": 301, "likes": 28 },
+        { "date": "Dec 1", "plays": 278, "likes": 19 },
+        { "date": "Dec 2", "plays": 352, "likes": 33 },
+        { "date": "Dec 3", "plays": 198, "likes": 16 }
+      ]
+    },
+    {
+      "id": "youtube",
+      "label": "YouTube",
+      "followers": 2460,
+      "days": [
+        { "date": "Nov 27", "plays": 820, "likes": 46 },
+        { "date": "Nov 28", "plays": 910, "likes": 51 },
+        { "date": "Nov 29", "plays": 640, "likes": 33 },
+        { "date": "Nov 30", "plays": 1204, "likes": 72 },
+        { "date": "Dec 1", "plays": 980, "likes": 58 },
+        { "date": "Dec 2", "plays": 1430, "likes": 81 },
+        { "date": "Dec 3", "plays": 760, "likes": 40 }
+      ]
+    },
+    {
+      "id": "xiaohongshu",
+      "label": "Xiaohongshu",
+      "followers": 5320,
+      "days": [
+        { "date": "Nov 27", "plays": 1540, "likes": 210 },
+        { "date": "Nov 28", "plays": 1688, "likes": 236 },
+        { "date": "Nov 29", "plays": 1210, "likes": 164 },
+        { "date": "Nov 30", "plays": 2094, "likes": 301 },
+        { "date": "Dec 1", "plays": 1876, "likes": 274 },
+        { "date": "Dec 2", "plays": 2310, "likes": 348 },
+        { "date": "Dec 3", "plays": 1422, "likes": 190 }
+      ]
+    },
+    {
+      "id": "douyin",
+      "label": "Douyin",
+      "followers": 8740,
+      "days": [
+        { "date": "Nov 27", "plays": 4200, "likes": 510 },
+        { "date": "Nov 28", "plays": 3880, "likes": 466 },
+        { "date": "Nov 29", "plays": 2910, "likes": 340 },
+        { "date": "Nov 30", "plays": 6120, "likes": 804 },
+        { "date": "Dec 1", "plays": 5404, "likes": 690 },
+        { "date": "Dec 2", "plays": 7032, "likes": 918 },
+        { "date": "Dec 3", "plays": 3644, "likes": 422 }
+      ]
+    }
+  ]
+}
